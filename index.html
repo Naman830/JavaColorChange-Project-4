@@ -1,0 +1,115 @@
+<htmln lang="en">
+<head>
+	<title>1st Creative project</title>
+	<meta charset ="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="styles.css">
+
+	<!-- GOOGLE FONT -->
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Aldrich&family=Courgette&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&family=Sevillana&display=swap" rel="stylesheet">
+
+
+
+</head>
+
+<body>
+
+	<header>
+		<nav>
+			<h1 id="logo">Portronics</h1>
+
+			<ul class="nav-links">
+
+				<li><a href="#" class="active">Home</a></li>
+				<li><a href="#">Product</a></li>
+				<li><a href="#">Features</a></li>
+				<li><a href="#">Reviews</a></li>
+				<li><a href="#">Pricing</a></li>
+				<li><a href="#">Contact</a></li>
+			</ul>
+		</nav>
+
+
+		<div class="content">
+			<img src="6.png" id="speaker">
+
+			<div class="about-content">
+				<h1>Wirless <span id="focus">Bluetooth</span> <br> 
+					Speaker of tommorow.
+				</h1>
+
+				<p>Bluetooth is a wireless communication technology that can be used for close-range data transmission from one digital device to another. Bluetooth is essentially a one-to-one wireless connection that uses 2.4 GHz-band radio waves.</p>
+
+				<h4>Price $54</h4>
+				<button>BUY NOW /-</button>
+
+
+				<div class="color-variant">
+					<img src="1.png">
+					<img src="3.png">
+					<img src="4.png">
+					<img src="5.png">
+					<img src="6.png">
+				</div>
+
+			</div>
+		</div>
+	</header>
+
+
+<script type="">
+
+
+const collection = document.querySelector('.color-variant');
+
+const img = collection.getElementsByTagName('img');
+
+const speaker = document.getElementById('speaker');
+
+const varColor = document.querySelector(':root');
+
+
+img[0].onclick = () => {
+
+	speaker.src="1.png";
+	varColor.style.setProperty('--main-color', '#d1632b')
+}
+
+
+img[1].onclick = () => {
+
+	speaker.src="3.png";
+	varColor.style.setProperty('--main-color', '#284e72')
+}
+
+img[2].onclick = () => {
+
+	speaker.src="4.png";
+	varColor.style.setProperty('--main-color', '#77c270')
+}
+
+img[3].onclick = () => {
+
+	speaker.src="5.png";
+	varColor.style.setProperty('--main-color', '#ba6ec0')
+}
+
+img[4].onclick = () => {
+
+	speaker.src="6.png";
+	varColor.style.setProperty('--main-color', '#c47493')
+}
+
+
+
+</script>
+
+
+
+</body>
+</html>
+
+
